@@ -6,6 +6,220 @@
 !
 
 ! ==============================
+!=ชื่อโดเมน.com 
+!==========•=======
+
+wellporn.com##section.item + div.hm
+wellporn.com##h4[data-original-text*="We use cookies! By using WellPorn, you agree to our use of cookies. "]
+pop.xxx##.adv-responsive
+
+fucknporn.com##li.item + li.hm
+
+niceporn.xxx##li.item + li.hm
+www.tommys-bookmarks.com##a[rel*="sponsored"]
+anysex.com##div.no_pop + div.no_pop
+f1.inporn.vip##.fh-line
+www.milfcuckold.com##header.topbar + div.hdr-mobile
+hotmovs.com##div.block_label + div
+
+xmilf.com##.nopop
+
+pornlaundry.com##div.wrapper + div.wrapper
+
+porn4fap.com##div.wrapper + div.wrapper
+
+porn4fap.com###underplayer_mobile
+porn4fap.com##.header__item
+fucknporn.com##script + div.brd
+abjav.me##.jw-reset.jw-channel
+www.momvids.com##video[src^="https://n2j9y0x0.bxcdn.net/"]
+www.justporn.com##.kt-api-related-container
+www.justporn.com##div.video + div.link-offer
+www.justporn.com##.header-adv
+abjav.me##div.categories + div.wrapper
+abjav.me##.banner__container
+th.faphouse.com##div.fh-footer + a.fh-bottom-sticky-banner
+www.pornoxo.com##.info-wrap
+f1.videojav.online##.jw-hardlink-inner
+
+anysex.com##.rtb-vs-video
+
+spankbang.com##.relative.inset-0
+spankbang.com###epom-e79868cc-styles + div.flex
+
+www.baidu.com###index-card
+
+
+
+hot-sex-tube.com,abjav.me##a[href*="t.javhd-trk.com/c1/6d9e"][target="_blank"]
+
+
+
+www.drtuber.com##.drt-title-box
+www.nuvid.com##div.drt-spot-title + div.drt-spot-frame
+
+txxx.com##a.listing-item + div.listing-item
+
+ab-xxx.com##a[data-translated*="1"]
+
+f1.videojav.online##div.wrapper + section
+f1.videojav.online##div.wrapper + div.wrapper
+
+pumpmilf.com##div.index-categories-inner + div.container
+www.katestube.com##.video-options
+www.katestube.com##.btn-sponsor
+
+
+||winporn.com^$popunder
+
+
+
+anybunny.me,e.xv-cdn.net##center + #js-adContainer
+
+||apmplus.volces.com.queniusz.com^
+||jibeno.xyz^$document
+
+www.titshub.com###player + div.underplayer_banner
+
+www.titshub.com##.adv-list
+www.titshub.com##div.video-side__adv_title
+
+www.titshub.com##div.spot_title + div.center-spot
+www.titshub.com##div.sticky-player + div.underplayer_banner
+
+
+f1.videojav.online##div.jw-reset + div.nopop
+pumpmilf.com##style + #aggw-slot
+
+! ==============================
+! T.JIBENO.XYZ
+! ==============================
+||t.jibeno.xyz^
+||t.jibeno.xyz/click^
+||t.jibeno.xyz^$document
+||t.jibeno.xyz^$popup
+*t.jibeno.xyz*
+||t.jibeno.xyz^$important,document
+||t.jibeno.xyz^$important,popup
+||t.jibeno.xyz^$important,websocket
+
+||ad.twinrdengine.com^
+||ad.twinrdengine.com/click^
+||ad.twinrdengine.com^$document
+||ad.twinrdengine.com^$popup
+*ad.twinrdengine.com*
+||ad.twinrdengine.com^$important,document
+||ad.twinrdengine.com^$important,popup
+||ad.twinrdengine.com^$important,websocket
+||trkpostback.com^
+||trkpostback.com/click^
+||trkpostback.com^$document
+||trkpostback.com^$popup
+*trkpostback.com*
+||trkpostback.com^$important,document
+||trkpostback.com^$important,popup
+||trkpostback.com^$important,websocket
+
+f1.videojav.online##.jw-hardlink-inner
+f1.videojav.online##div.jw-reset + div.nopop
+zmdb.net##div[data-testid*="click-ad-overlay"]
+
+www.pornhd3x.tv###schedule-eps
+www.porn300.com##.visible-under-920
+www.porn300.com##.mb-xs
+www.porn300.com##.ads-top
+www.porn300.com##section + div.js-sticky-banner
+
+www.inxxx.com##a[href*="/to/show-more-cams/"]
+neporn.com##.neporn-offer-bar
+www.pornhd3x.tv##div.fade + div.alert-bottom
+
+neporn.com##.top
+zmdb.net##html[data-scroll-behavior*="smooth"]
+
+
+f1.xjav.club##.fh-slider__header
+anybunny.me##.bb_mobile
+
+
+
+japan-whores.com##.fp-brand
+zmdb.net##div[data-testid*="click-ad-overlay"]
+xgroovy.com##.headZ
+xgroovy.com##.headC.headZ
+xgroovy.com##.ts-im-container
+xgroovy.com##div.site-header-wrapper + #headMA
+
+m.xcum.com###XBm-Dynamic-Tab + div.mob_under_player
+ab-xxx.com##div.headline + div.video-info
+
+www.pornoxo.com##.cb-blur-overlay
+
+www.pornoxo.com##.zn-wrapper-small
+
+japan-whores.com##style + a.fh-line
+japan-whores.com##.fh-special
+
+
+txxx.com##.fah-btn.nopop
+
+
+@@||badblock.celenity.dev
+
+sexu.site##.player__line
+
+adultxhub.com##.bar-link
+japanesematures.com##.bar-link
+
+m.iceporn.club##div.wrap-better-content + div.introduction
+www.asianmuffin.com##.fp-brand
+www.asianmuffin.com##.bar-link
+www.cartoonporn.com##div.header + div.box
+www.cartoonporn.com##.footer_spots
+www.cartoonporn.com##br + div.spot
+
+
+
+
+
+www.pornoxo.com##a[href*="a.adtng.com/get/100"][target="_blank"]
+
+!===============จบ===================
+
+
+!======ทดสอบ=====
+
+
+
+
+!====หนังไทย====!
+
+
+
+!======all======t
+##span[data-original-text*="Ad"]
+##center[data-original-text*="Advertisement"]
+##div[data-original-text*="Advertisement"]
+##.advertisement
+##.ad-wrapper.-mt-2
+##.ad-wrapper
+##.ads-stripchat-link
+##.bar-link
+##.fh-line2
+##style + a.fh-line
+##.__bai-overlay
+
+##.adContainer
+##+js(remove-attr, href, [onclick*="window.open"])
+##+js(remove-attr, target, a[href*="ad"])
+##+js(remove-event-listener, click, location)
+||example.com^$script,domain=เว็บหนัง.com
+!เ===============เด้ง=====
+
+
+
+
+! ==============================
 ! TXXX.ME
 ! ==============================
 txxx.me##span.fah-btn__label
