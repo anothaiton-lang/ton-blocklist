@@ -1,46 +1,92 @@
-! Title: ♈️ JS
+! Title: ♈️ ลีสblock
 ! Description: JS & block
 ! Homepage: https://github.com/Tony2522tony/ton-blocklist
 ! Expires: 1 days
-! Version: 1.0.8
+! Version: 1.0.9
 !
 
 
-##.b-thumb-col
-##.tabs-related.tabs
-##.related.thumb-list
-##.js-related.related.b-thumb-list
-##.js-recommended-wrapper.recomend.b-thumb-list
-##.js-recommended-wrapper.b-related
-##.b-thumb-col
-##.b-related
-##.js-recommended-wrapper
-##.b-secondary-column__aside
-##.b-links-cloud
-###relatedVideos
-###spot_video_underplayer_livecams
-##.video-page__related
-##.livecams
-###list_videos_related_videos
-##.related-content
-##a[rel*="sponsored"]
-###adstripe
-##.btn-adv_player
-##.ad-url
-##.__bai-overlay
-##a[rel*="nofollow sponsored"]
-##.adv-list
-##.video-side__adv_title.spot_title
-##.ad-sdk-pause-overlay
-##.underplayer_banner
-##.js-native-ad
-##a[target="_blank"][href*=".com"]
-##a[target="_blank"][href*=".me"]
 
-*##a[href*="erito.com/landing"][target="_blank"]
-*##a[href^="https://enter.javhd.com/"]
-*##a[href^="https://txxx.me/"]
-*##.video_page iframe:not([src*="player"])
-*##a[href^="https://r.trackwilltrk.com/"]
-*##a[href^="https://www.c4cgmn8trk.com/"]
-*##.footer-ads
+privatehomeclips.com##.jw-hardlink-inner##.coockie_text
+||pornstarerotic.com^
+###btm-mix-ad > #btm-mix-tile
+
+
+
+
+privatehomeclips.com##.jw-hardlink-inner
+porm.xxx##li.item
+porm.xxx,fucknporn.com##div.coockie_text + span.button_link
+porm.xxx,fucknporn.com##div.coockie_text
+fucknporn.com##.coockie_text
+xjav.tube##.jw-hardlink-inner
+ooxxx.vip##.modelsbar__wrapper
+vxxx.com##.nvqsskkrskqsk
+thrupnies.com##div.pl-mini-ui + div.ad-sdk-overlay
+thrupnies.com##div.pl-mini-ui
+japan-whores.com##div.fp-ui
+www.pornoxo3.com##div.js-quiet + a
+w4nkr.com##div.pl-mini-ui
+www.perfectgirls.xxx##script + div.cookiesBanner
+www.redtube.com##.cookie_consent_content
+www.pornhat.com##div.age-popup + div.cookiesBanner
+xhwide.com##div.subscribe-block__wrapper + div
+xhwide.com##._663b3223
+xhwide.com##.player-handy-sponsor__gft
+xhwide.com##.opgH-pKnLL
+xhwide.com##._6be5293f
+xhwide.com##.mobile-7fb8b
+f1.manysex.vip##div.undp + h4
+f1.manysex.vip##.headline
+f1.manysex.vip##div.headline + section
+f1.manysex.vip##.nopop
+f1.manysex.vip##div.notifications + div.cookies-notify
+f1.manysex.vip##.header__item
+m.nuvid.com##div + a.ad-url
+hclips.com##.jw-hardlink-inner
+hclips.com##div.jw-reset-text + div.jw-reset-text
+vjav.tube##div.footer + div.cookies-policy-block
+vjav.tube##.nopop
+upornia.com##div.jw-reset + a.jw-logo
+upornia.com##.jw-hardlink-inner
+abjav.me##div.jw-icon + a.unlock-full-btn
+www.eporner.com###movieplayer-box + div
+www.iceporn.club##span.drt-ad-title + span.binded
+wellporn.com##section.item + div.hm
+www.theyarehuge.com##.tb-line
+www.theyarehuge.com##.fh-item
+www.theyarehuge.com##a.drclass + div.tah-spot
+www.theyarehuge.com##a.item + div.tah-spot
+japflaps.com##div.pl + div.kvs-fh-bar
+senzuri.tube##.nopop
+txxx.com##footer.footer + div.cookie-notify
+niceporn.xxx##li.item + li.hm
+niceporn.xxx##div.coockie_text + span.button_link
+niceporn.xxx##.coockie_text
+fucknporn.com##li.item + li.hm
+green.porn##section.item + div.hm
+green.porn##div.coockie_text + span.button_link
+green.porn##.coockie_text
+www.momvids.com##div.player + div.more-videos
+pornsteak.com##.adv-responsive
+pornsteak.com##div.coockie_text + span.button_link
+pornsteak.com##.coockie_text
+xmilf.com##.nopop
+xmilf.com##div.videoplayer + section
+vjav.com##.nopop
+vjav.com##.cookies-policy-block
+vxxx.com##div + div.pwa-ad
+vxxx.com##.nopop
+vxxx.com##div.notify + div.cookies-notify
+xbabe.com##div + div.h100
+www.videojav.com##div.spot_title + div.center-spot
+www.videojav.com##.video-side__adv_title
+www.analdin.com##h2 + a.brazzers-link
+zbporn.com###ui-id-1 + div.block-t
+crocotube.com##script + div.ct-holder
+www.pornlib.com###spot_top_livecams + span.spot-title
+txxx.me##footer.footer + div.cookie-notify
+f1.inporn.vip##.usgmmgggqggmggocqgmgs
+f1.inporn.vip##.nopop
+f1.inporn.vip##div.video-info__categories + section.gmccsgssosggocqgmgs
+f1.inporn.vip##div.partners-wrap + div.wrapper
